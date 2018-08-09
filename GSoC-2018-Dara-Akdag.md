@@ -16,4 +16,5 @@ The recommender script need to be finished, which includes correcting the curren
 http://gsoc18bawiz.blogspot.com/
 
 ### Links to code commits / repositories
-
+My private github with the OntologyTags sub-module and the recommender script. 
+https://github.com/bawiz/gsoc

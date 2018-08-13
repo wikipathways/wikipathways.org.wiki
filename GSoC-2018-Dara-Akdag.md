@@ -16,6 +16,6 @@ The recommender script need to be finished, which includes correcting the curren
 http://gsoc18bawiz.blogspot.com/
 
 ### Links to code commits / repositories
-* Bug fix in current codebase:
-* OntologyTag sub-module:
+* Bug fix in current codebase: 
+* OntologyTag sub-module: https://github.com/wikipathways/gsoc_onttags/
 * Commits to clean up current upgrade codebase and include new sub-module:

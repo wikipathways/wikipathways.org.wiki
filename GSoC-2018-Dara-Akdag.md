@@ -20,3 +20,4 @@ http://gsoc18bawiz.blogspot.com/
 * Commits to clean up current upgrade codebase and include new sub-module: https://github.com/wikipathways/mediawiki-extensions-WikiPathways/pull/1/commits/c39489d4cee0f8f8f2fee0b7c89ec188d3ad0df3
 https://github.com/wikipathways/wikipathways-upgrade-2017/pull/29/commits/403a871552532fff6cb09cb53c49fe5afa5ff97e
 * Bug fix in current codebase: 
+https://github.com/wikipathways/wikipathways.org/pull/79

@@ -1,5 +1,5 @@
 ## WikiPathways Ontology Tags
-
+This project was done within the Google Summer of Code 2018.
 ### Project Summary
 The main objective of this project was to figure out why there was a mismatch in the ontology tags displayed on the pathway pages and the information stored in the GPML file of the same pathway. This mismatch was not present in all pathways and thus some investigation work was required to figure out why the ontology tags were fetched inconsistently. The secondary objective was to create recommendation functionality, to suggest pathway specific ontology tags fetched with the BioPortal recommender API, when the pathway first is created.  
 ### Work done
